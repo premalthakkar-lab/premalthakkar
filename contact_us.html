@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>GlobExplore — Contact</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;700&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head><body>
+  <div class="container">
+    <header class="navbar">
+      <div class="brand"><img src="logo.png" alt="GlobExplore logo"><h1>GlobExplore</h1></div>
+      <nav class="navlinks" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact_us.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section style="margin-top:18px">
+        <h2 style="font-family:var(--ff-serif);font-size:28px">Get in touch</h2>
+        <p style="color:var(--muted)">Fill out the form and we'll get back to you.</p>
+
+        <div class="contact-grid">
+          <form class="form" aria-label="Contact form">
+            <label for="name">Name</label>
+            <input id="name" placeholder="Your full name">
+
+            <label for="email">Email</label>
+            <input id="email" type="email" placeholder="you@gmail.com">
+
+            <label for="gender">Gender</label>
+            <select id="gender" >
+              <option style="color: black;">Prefer not to say</option>
+              <option style="color: black;">Female</option>
+              <option style="color: black;">Male</option>
+              <option style="color: black;">Other</option>
+            </select>
+
+            <label for="country">Country</label>
+            <select id="country">
+              <option style="color: black;">India</option>
+              <option style="color: black;">United States</option>
+              <option style="color: black;">United Kingdom</option>
+              <option style="color: black;">Canada</option>
+              <option style="color: black;">Australia</option>
+            </select>
+
+            <label for="message">Message</label>
+            <textarea id="message" placeholder="Write your message..."></textarea>
+
+            <div style="display:flex;gap:10px;align-items:center;justify-content:space-between">
+              <div style="color:var(--muted)">Or contact us: <br><strong style="color:var(--accent)">hello@globexplore.com</strong></div>
+              <button class="button" type="button">Send Message</button>
+            </div>
+          </form>
+
+          <aside style="background:var(--card);padding:18px;border-radius:12px">
+            <h3>Contact Details</h3>
+            <p style="color:var(--muted)">Email: <strong>hello@globexplore.com</strong></p>
+            <p style="color:var(--muted)">Phone: <strong>+91 12345 67890</strong></p>
+
+            <div style="margin-top:12px">
+              <div class="section-title">Follow us</div>
+              <div class="socials" style="margin-top:8px">
+                <div class="icon" title="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5z" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z" stroke="currentColor" stroke-width="1.2"></path><path d="M17.5 6.5h.01" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></div>
+                <div class="icon" title="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M18 2h-3a4 4 0 0 0-4 4v3H8v4h3v7h4v-7h3l1-4h-4V6a1 1 0 0 1 1-1h2V2z" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                <div class="icon" title="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v6h-4v-6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v6h-4v-12h4v2" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                <div class="icon" title="X/Twitter"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M23 3s-1 4-5 6c0 0-4 1-7-1 0 0-4 7-11 7 0 0 7 4 13 1 0 0 3 1 6 1 0 0 4-1 6-7" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>© <strong>GlobExplore</strong></div>
+      <div style="opacity:0.9">Designed with ❤️ — GlobExplore</div>
+    </footer>
+  </div>
+</body>
+</html>
